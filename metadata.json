@@ -1,0 +1,6 @@
+{
+  "name": "Kriss Auto Ventures",
+  "description": "Ford automotive spare parts and accessories e-commerce platform for Kriss Auto Ventures Nigeria, featuring vehicle fitment selection, smart OEM reference search, product catalogue, and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
